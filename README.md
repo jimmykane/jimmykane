@@ -23,6 +23,10 @@ I’m the sole maintainer of this JavaScript and TypeScript library for reading 
 
 This toolkit helps coding agents document their changes in pull requests with test results and before-and-after screenshots.
 
+**[YAOF (Yet Another Orca Factory)](https://github.com/jimmykane/yaof)** · [Bootstrap](https://github.com/jimmykane/yaof/blob/main/BOOTSTRAP.md)
+
+I built this Markdown toolkit for Orca to run independent bots for code review, optional acceptance testing, production monitoring and release preparation. The owner directs implementation and decides what ships.
+
 ## Professional experience
 
 My work spans e-commerce, payments and sports technology. I took a marketplace from design to launch and shipped AI tools that summarise reviews and help sellers write listings. I also built and ran backend services for an order-processing platform with **40M+ records**.
