@@ -1,46 +1,40 @@
-<p align="center">
-  <strong>I'm Dimitrios, a senior full-stack engineer and mountain bike racer.</strong><br>
-  I build e-commerce platforms and open-source tools for athletes and developers.
-</p>
+# Dimitrios Kanellopoulos
 
----
+Senior full-stack engineer · Open-source maintainer · Netherlands
 
-## Open source
+I build production software around data platforms, e-commerce, cloud systems and developer tooling. I enjoy taking a product from the initial architecture through implementation, operations and long-term maintenance.
 
-**[Quantified Self](https://github.com/jimmykane/quantified-self)** · [Live app](https://quantified-self.io/) · **About 230K activities synced**
+[Website](https://dimitrioskanellopoulos.com/) · [LinkedIn](https://www.linkedin.com/in/dimitrioskanellopoulos/)
 
-I built and maintain a training platform that brings together data from Garmin, Suunto, COROS and Wahoo. Athletes can [compare two recordings of the same ride](https://quantified-self.io/features/workout-data-comparison) or [ask the AI assistant](https://quantified-self.io/features/ai-insights) how their training has changed over time.
+## Selected open-source projects
 
-**[Sports Lib](https://github.com/sports-alliance/sports-lib)** · [Documentation](https://sports-alliance.github.io/sports-lib/)
+| Project | What it does |
+| --- | --- |
+| [**Quantified Self**](https://github.com/jimmykane/quantified-self) | Endurance training platform with multi-provider sync, GPS and fitness analysis, workout planning and MCP. [Live app](https://quantified-self.io/) |
+| [**Sports Lib**](https://github.com/sports-alliance/sports-lib) | TypeScript library for importing, exporting and analysing FIT, GPX, TCX and JSON activities and routes. [Docs](https://sports-alliance.github.io/sports-lib/) |
+| [**FIT File Parser**](https://github.com/jimmykane/fit-parser) | JavaScript and TypeScript library for parsing and encoding binary FIT files. [npm](https://www.npmjs.com/package/fit-file-parser) |
+| [**Engineering Workflows**](https://github.com/jimmykane/engineering-workflows) | Reusable engineering workflows for coding agents, review evidence and verification. |
+| [**YAOF**](https://github.com/jimmykane/yaof) | Owner-supervised coding-agent workflows for independent review, testing, monitoring and release preparation. |
 
-I created the TypeScript library behind Quantified Self. It gives developers one API for analysing activities across FIT, GPX, TCX and JSON files.
+## Selected engineering work
 
-**[FIT File Parser](https://github.com/jimmykane/fit-parser)** · [npm](https://www.npmjs.com/package/fit-file-parser)
+- Built and operated a training platform with approximately 230K activities synced.
+- Designed and launched an e-commerce marketplace, including AI-assisted seller tools.
+- Built and operated backend services for an order-processing platform with 40M+ records.
 
-I’m the sole maintainer of this JavaScript and TypeScript library for reading and writing FIT files from sports watches and bike computers.
+## Research & disclosures
 
-**[Engineering Workflows](https://github.com/jimmykane/engineering-workflows)** · [Example PR](https://github.com/jimmykane/engineering-workflows/pull/4#evidence)
+**[Codex Desktop privacy investigation](https://github.com/openai/codex/issues/71902)** · December 2026
 
-This toolkit helps coding agents document their changes in pull requests with test results and before-and-after screenshots.
-
-**[YAOF (Yet Another Orca Factory)](https://github.com/jimmykane/yaof)** · [Bootstrap](https://github.com/jimmykane/yaof/blob/main/BOOTSTRAP.md)
-
-I built this Markdown toolkit for Orca to run independent bots for code review, optional acceptance testing, production monitoring and release preparation. The owner directs implementation and decides what ships.
-
-## Professional experience
-
-My work spans e-commerce, payments and sports technology. I took a marketplace from design to launch and shipped AI tools that summarise reviews and help sellers write listings. I also built and ran backend services for an order-processing platform with **40M+ records**.
+Topics: network inspection, privacy controls, reverse engineering and reproducible testing.
 
 ## Tech stack
 
-<p>
-  <img alt="TypeScript, React, Angular, Python, FastAPI, Node.js, Kotlin, AWS, Google Cloud, Firebase, PostgreSQL, RabbitMQ, Docker and GitHub Actions" src="https://skillicons.dev/icons?i=ts,react,angular,py,fastapi,nodejs,kotlin,aws,gcp,firebase,postgres,rabbitmq,docker,githubactions&amp;perline=7">
-</p>
+| Area | Technologies |
+| --- | --- |
+| Languages | `TypeScript` · `JavaScript` · `Python` · `Kotlin` |
+| Full stack | `Angular` · `React` · `Node.js` · `FastAPI` |
+| Data | `PostgreSQL` · `Firestore` · `RabbitMQ` |
+| Infrastructure | `AWS` · `Google Cloud` · `Docker` · `GitHub Actions` |
 
-- **Frontend** · React, TypeScript, Angular
-- **Backend** · Python, FastAPI, Node.js
-- **Cloud and data** · AWS, Google Cloud, Firebase, PostgreSQL
-
-## Contact
-
-[LinkedIn](https://www.linkedin.com/in/dimitrioskanellopoulos/) · [Website](https://dimitrioskanellopoulos.com/)
+Outside of code, I race mountain bikes and I’m a father.
